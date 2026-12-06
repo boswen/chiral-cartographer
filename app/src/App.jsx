@@ -875,7 +875,7 @@ function App() {
         <CardContent className="space-y-4">
           <div className="flex flex-col sm:flex-row gap-4">
             <Button 
-              onClick={() => window.open('https://www.extra-life.org/participants/BoswenMcBastok/donate', '_blank')}
+              onClick={() => window.open('https://dd.extra-life.org/participants/Boswen2026/donate', '_blank')}
               variant="outline"
               className="flex items-center gap-2"
             >
@@ -883,7 +883,7 @@ function App() {
               Donate Now!
             </Button>
             <Button 
-              onClick={() => window.open('https://www.extra-life.org/index.cfm?fuseaction=register.start&eventID=559&teamID=69344&success=donordrive.team&successParameters=teamID', '_blank')}
+              onClick={() => window.open('https://dd.extra-life.org/index.cfm?fuseaction=register.start&eventID=562&teamID=74029&success=donordrive.team&successParameters=teamID', '_blank')}
               variant="outline"
               className="flex items-center gap-2"
             >
